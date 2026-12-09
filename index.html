@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow Bestie ✨ | Viral Makeup, Swatches & GRWM</title>
+    <!-- Carga de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans y Fraunces -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Fraunces', 'serif'],
+                    },
+                    colors: {
+                        // Paleta Rosita Claro & Color Hueso Aesthetic
+                        pinky: {
+                            50: '#FFF8FA',
+                            100: '#FFEFF4',
+                            200: '#FFD6E4',
+                            300: '#FFB3CE',
+                            400: '#FF7EB0',
+                            500: '#F44E8E',
+                            600: '#D93272',
+                        },
+                        hueso: {
+                            50: '#FDFBF7',  // Color hueso principal ultra claro
+                            100: '#F8F3EA', // Color hueso suave para tarjetas
+                            200: '#EFE6D8', // Bordes hueso
+                            300: '#E2D4C0',
+                        },
+                        cocoa: {
+                            700: '#5C4B51',
+                            900: '#332429',
+                        }
+                    },
+                    animation: {
+                        'float': 'float 4s ease-in-out infinite',
+                        'marquee': 'marquee 20s linear infinite',
+                        'pulse-glow': 'pulseGlow 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px) rotate(0deg)' },
+                            '50%': { transform: 'translateY(-10px) rotate(2deg)' },
+                        },
+                        marquee: {
+                            '0%': { transform: 'translateX(0%)' },
+                            '100%': { transform: 'translateX(-50%)' },
+                        },
+                        pulseGlow: {
+                            '0%, 100%': { boxShadow: '0 0 0 0 rgba(255, 126, 176, 0.4)' },
+                            '50%': { boxShadow: '0 0 25px 6px rgba(255, 126, 176, 0.25)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .soft-shadow {
+            box-shadow: 0 18px 40px -12px rgba(244, 78, 142, 0.2);
+        }
+        .glass-pink {
+            background: rgba(253, 251, 247, 0.85);
+            backdrop-filter: blur(16px);
+        }
+        /* Efecto de brillo glossy sobre tarjetas */
+        .gloss-shine {
+            position: relative;
+            overflow: hidden;
+        }
+        .gloss-shine::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -75%;
+            width: 50%;
+            height: 200%;
+            background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,0.45) 50%, rgba(255,255,255,0) 100%);
+            transform: rotate(25deg);
+            transition: all 0.75s ease;
+            pointer-events: none;
+        }
+        .gloss-shine:hover::after {
+            left: 130%;
+        }
+    </style>
+</head>
+<body class="bg-hueso-50 text-cocoa-900 antialiased selection:bg-pinky-200 selection:text-pinky-600 overflow-x-hidden">
+
+    <!-- Banner Superior Dinámico -->
+    <div class="bg-gradient-to-r from-pinky-200 via-pinky-100 to-pinky-200 text-cocoa-900 py-2.5 overflow-hidden border-b border-pinky-300/60 text-xs font-extrabold tracking-wide">
+        <div class="flex whitespace-nowrap animate-marquee w-max">
+            <span class="mx-5">🍒 CHERRY COLA LIPS ARE IN</span>
+            <span class="mx-5">✨ GLASS SKIN & DEWY BLUSH</span>
+            <span class="mx-5">🎀 TEST: ¿CUÁL ES TU MAKEUP AESTHETIC?</span>
+            <span class="mx-5">🧚‍♀️ DOUYIN FAIRY GLITTER</span>
+            <span class="mx-5">🍓 GRWM VIRALES EN 45 SEGUNDOS</span>
+            <span class="mx-5">🍒 CHERRY COLA LIPS ARE IN</span>
+            <span class="mx-5">✨ GLASS SKIN & DEWY BLUSH</span>
+            <span class="mx-5">🎀 TEST: ¿CUÁL ES TU MAKEUP AESTHETIC?</span>
+            <span class="mx-5">🧚‍♀️ DOUYIN FAIRY GLITTER</span>
+            <span class="mx-5">🍓 GRWM VIRALES EN 45 SEGUNDOS</span>
+        </div>
+    </div>
+
+    <!-- Navegación Fija -->
+    <header class="sticky w-full top-0 z-40 glass-pink border-b border-hueso-200 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-2.5 group">
+                    <div class="w-11 h-11 rounded-2xl bg-gradient-to-tr from-pinky-500 to-pinky-300 text-white flex items-center justify-center text-xl shadow-md group-hover:rotate-12 transition duration-300">
+                        🎀
+                    </div>
+                    <div>
+                        <span class="font-serif text-2xl font-bold tracking-tight text-cocoa-900 block leading-none">
+                            glow<span class="text-pinky-500 italic">bestie</span>
+                        </span>
+                        <span class="text-[10px] font-extrabold uppercase tracking-widest text-pinky-500">beauty magazine</span>
+                    </div>
+                </a>
+
+                <!-- Menú Desktop -->
+                    <a href="#bento-trends" class="text-sm font-bold text-cocoa-700 hover:text-pinky-500 transition">Estilos 🔥</a>
+                    <a href="#paso-a-paso" class="text-sm font-bold text-cocoa-700 hover:text-pinky-500 transition">Paso a Paso 💄</a>
+                    <a href="#grwm" class="text-sm font-bold text-cocoa-700 hover:text-pinky-500 transition">GRWM Reels 🎥</a>
+                    <a href="#quiz" class="text-sm font-bold text-cocoa-700 hover:text-pinky-500 transition">Vibe Quiz 🔮</a>
+                    <button onclick="openNewsletterModal()" class="bg-pinky-400 hover:bg-pinky-500 text-white text-sm font-extrabold px-6 py-2.5 rounded-full transition duration-300 shadow-lg shadow-pinky-300/60 flex items-center gap-1.5 animate-pulse-glow">
+                        <span>Join Bestie Club</span> 🩰
+                    </button>
+                </nav>
+
+                <!-- Botón Menú Móvil -->
+                <button id="mobile-menu-btn" class="md:hidden p-2.5 rounded-2xl bg-pinky-100 text-pinky-600 focus:outline-none border border-pinky-200" aria-label="Abrir menú">
+                    <i class="fa-solid fa-bars text-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menú Móvil Desplegable -->
+        <div id="mobile-menu" class="hidden md:hidden bg-hueso-50 border-b border-pinky-200 px-4 pt-2 pb-6 space-y-2 shadow-xl">
+            <a href="#bento-trends" class="block px-4 py-3 rounded-2xl text-base font-bold text-cocoa-900 hover:bg-pinky-100">Estilos en Tendencia 🔥</a>
+            <a href="#paso-a-paso" class="block px-4 py-3 rounded-2xl text-base font-bold text-cocoa-900 hover:bg-pinky-100">Paso a Paso 💄</a>
+            <a href="#grwm" class="block px-4 py-3 rounded-2xl text-base font-bold text-cocoa-900 hover:bg-pinky-100">GRWM Reels 🎥</a>
+            <a href="#quiz" class="block px-4 py-3 rounded-2xl text-base font-bold text-cocoa-900 hover:bg-pinky-100">Vibe Quiz 🔮</a>
+            <button onclick="openNewsletterModal()" class="w-full mt-2 bg-pinky-400 text-white text-center font-extrabold px-5 py-3.5 rounded-full shadow-md">
+                Join Bestie Club 🩰
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO EDITORIAL DE ALTO IMPACTO (Estilo Revista Digital + Collage Visual) -->
+    <section class="relative pt-8 pb-16 md:pt-14 md:pb-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <!-- Luces ambientales en rosita y hueso -->
+        <div class="absolute top-0 left-1/4 w-96 h-96 bg-pinky-200/50 rounded-full blur-3xl -z-10"></div>
+        <div class="absolute bottom-0 right-10 w-80 h-80 bg-hueso-200/80 rounded-full blur-3xl -z-10"></div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <!-- Columna Izquierda: Titular Llamativo -->
+            <div class="lg:col-span-6 space-y-6 text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-pinky-100 border border-pinky-300/70 text-pinky-600 text-xs font-extrabold tracking-wide shadow-xs">
+                    <span class="w-2 h-2 rounded-full bg-pinky-500 animate-ping"></span>
+                    <span>GUÍA DE MAQUILLAJE • BADDIE, COQUETTE & MÁS</span>
+                </div>
+                
+                <h1 class="font-serif text-4xl sm:text-6xl lg:text-[3.9rem] font-bold text-cocoa-900 leading-[1.06] tracking-tight">
+                    Aprende a maquillarte <span class="text-pinky-500 italic">baddie, coquette</span> o glow. 🎀
+                </h1>
+                
+                <p class="text-cocoa-700 text-base sm:text-lg leading-relaxed max-w-xl mx-auto lg:mx-0 font-medium">
+                    Guías súper fáciles y visuales para lograr los estilos que sí se llevan: desde un <strong>Baddie Glam</strong> con delineado marcado hasta un <strong>Coquette Blush</strong> bien tierno.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-3.5 justify-center lg:justify-start pt-2">
+                    <a href="#paso-a-paso" class="inline-flex items-center justify-center gap-2 bg-pinky-400 hover:bg-pinky-500 text-white font-extrabold px-8 py-4 rounded-full shadow-xl shadow-pinky-300/70 transition duration-300 transform hover:-translate-y-1 text-sm sm:text-base">
+                        Ver Paso a Paso 💄
+                    </a>
+                    <a href="#bento-trends" class="inline-flex items-center justify-center gap-2 bg-hueso-100 hover:bg-pinky-100 text-cocoa-900 border border-pinky-200 font-extrabold px-7 py-4 rounded-full transition duration-300 text-sm sm:text-base">
+                        <span>Explorar Estilos</span> 🔥
+                    </a>
+                </div>
+
+                <!-- Píldoras de estilos virales -->
+                <div class="pt-3 flex flex-wrap justify-center lg:justify-start gap-2">
+                    <button onclick="selectTutorialStyle('baddie'); document.getElementById('paso-a-paso').scrollIntoView({behavior:'smooth'});" class="px-3.5 py-1.5 rounded-full bg-pinky-100 hover:bg-pinky-200 border border-pinky-200 text-xs font-extrabold text-pinky-600 transition">💋 Baddie Glam</button>
+                    <button onclick="selectTutorialStyle('coquette'); document.getElementById('paso-a-paso').scrollIntoView({behavior:'smooth'});" class="px-3.5 py-1.5 rounded-full bg-pinky-100 hover:bg-pinky-200 border border-pinky-200 text-xs font-extrabold text-pinky-600 transition">🎀 Coquette</button>
+                    <button onclick="selectTutorialStyle('douyin'); document.getElementById('paso-a-paso').scrollIntoView({behavior:'smooth'});" class="px-3.5 py-1.5 rounded-full bg-pinky-100 hover:bg-pinky-200 border border-pinky-200 text-xs font-extrabold text-pinky-600 transition">🧚‍♀️ Douyin Fairy</button>
+                    <button onclick="selectTutorialStyle('clean'); document.getElementById('paso-a-paso').scrollIntoView({behavior:'smooth'});" class="px-3.5 py-1.5 rounded-full bg-pinky-100 hover:bg-pinky-200 border border-pinky-200 text-xs font-extrabold text-pinky-600 transition">🧊 Clean Girl</button>
+                </div>
+            </div>
+
+            <!-- Columna Derecha: Collage Visual Dinámico de 3 Fotos Editorial Impactantes -->
+            <div class="lg:col-span-6 relative">
+                <!-- Sticker flotante 1 -->
+                <div class="hidden sm:flex animate-float absolute -top-5 left-4 z-30 bg-hueso-50/95 backdrop-blur-md border border-pinky-300 px-4 py-2.5 rounded-2xl shadow-xl items-center gap-2.5">
+                    <span class="text-2xl">💋</span>
+                    <div>
+                        <p class="text-[10px] font-extrabold text-pinky-500 uppercase tracking-wider">Trending #1</p>
+                        <p class="text-xs font-extrabold text-cocoa-900">Cherry Glaze Lip Oil</p>
+                    </div>
+                </div>
+
+                <!-- Sticker flotante 2 -->
+                <div class="hidden sm:flex animate-float absolute -bottom-4 right-6 z-30 bg-pinky-400 text-white px-4 py-2.5 rounded-full shadow-xl items-center gap-2" style="animation-delay: 1.5s;">
+                    <span class="text-sm">✨</span>
+                    <span class="text-xs font-extrabold tracking-wide">100% Aesthetic Approved</span>
+                </div>
+
+                <!-- Grid Collage Asimétrico -->
+                <div class="grid grid-cols-12 gap-3.5 sm:gap-4 items-center">
+                    <!-- Foto Principal Grande (Close-up Editorial Glossy) -->
+                    <div class="col-span-7 gloss-shine rounded-[2rem] p-2 bg-gradient-to-b from-pinky-200 to-hueso-200 soft-shadow">
+                        <div class="aspect-[3/4] rounded-[1.6rem] overflow-hidden relative bg-pinky-100">
+                            <img 
+                                src="https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?auto=format&fit=crop&w=900&q=90" 
+                                alt="Maquillaje glossy rosita editorial" 
+                                class="w-full h-full object-cover hover:scale-105 transition duration-700"
+                                onerror="this.onerror=null;this.src='https://placehold.co/600x800/FFD6E4/332429?text=Glossy+Look';"
+                            >
+                            <div class="absolute inset-0 bg-gradient-to-t from-cocoa-900/50 via-transparent to-transparent"></div>
+                            <button onclick="openVideoModal('GRWM: Dewy Pink Blush & Gloss 🍓', 'https://assets.mixkit.co/videos/preview/mixkit-young-woman-applying-lip-gloss-39884-large.mp4', 'El secreto para ese brillo efecto cristal en mejillas y labios usando solo productos en crema y lip oil.')" class="absolute bottom-3.5 left-3.5 right-3.5 bg-hueso-50/95 backdrop-blur-md px-3.5 py-2.5 rounded-2xl flex items-center justify-between border border-pinky-200 hover:bg-pinky-50 transition">
+                                <span class="text-xs font-extrabold text-cocoa-900">Ver Tutorial 🎥</span>
+                                <span class="w-7 h-7 rounded-full bg-pinky-400 text-white flex items-center justify-center text-[10px]">
+                                    <i class="fa-solid fa-play ml-0.5"></i>
+                                </span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Columna Derecha del Collage: 2 Fotos Apiladas Llamativas -->
+                    <div class="col-span-5 space-y-3.5 sm:space-y-4">
+                        <!-- Foto Arriba: Textura / Labios Glossy -->
+                        <div class="gloss-shine rounded-[1.8rem] p-2 bg-hueso-100 border border-pinky-200 soft-shadow">
+                            <div class="aspect-square rounded-[1.4rem] overflow-hidden relative bg-pinky-100">
+                                <img 
+                                    src="https://images.unsplash.com/photo-1619451334792-150fd785ee74?auto=format&fit=crop&w=700&q=90" 
+                                    alt="Labios jugosos Cherry Lip Combo" 
+                                    class="w-full h-full object-cover hover:scale-105 transition duration-700"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/500x500/FFD6E4/332429?text=Lip+Combo';"
+                                >
+                                <span class="absolute top-2.5 left-2.5 bg-hueso-50/90 text-cocoa-900 text-[10px] font-extrabold px-2.5 py-1 rounded-full">🍒 Lip Glaze</span>
+                            </div>
+                        </div>
+
+                        <!-- Foto Abajo: Cristales / Ojos Editorial -->
+                    <div class="col-span-5 space-y-3.5 sm:space-y-4">
+                        <!-- Foto Arriba: Labios Glossy Baddie/Cherry -->
+                        <div class="gloss-shine rounded-[1.8rem] p-2 bg-hueso-100 border border-pinky-200 soft-shadow">
+                            <div class="aspect-square rounded-[1.4rem] overflow-hidden relative bg-pinky-100">
+                                <img 
+                                    src="https://images.unsplash.com/photo-1619451334792-150fd785ee74?auto=format&fit=crop&w=700&q=90" 
+                                    alt="Labios jugosos Baddie Lip Combo" 
+                                    class="w-full h-full object-cover hover:scale-105 transition duration-700"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/500x500/FFD6E4/332429?text=Baddie+Lips';"
+                                >
+                                <span class="absolute top-2.5 left-2.5 bg-hueso-50/90 text-cocoa-900 text-[10px] font-extrabold px-2.5 py-1 rounded-full">💋 Baddie Lips</span>
+                            </div>
+                        </div>
+
+                        <!-- Foto Abajo: Cristales / Ojos Editorial -->
+                        <div class="gloss-shine rounded-[1.8rem] p-2 bg-pinky-100 border border-pinky-200 soft-shadow">
+                            <div class="aspect-[4/5] rounded-[1.4rem] overflow-hidden relative bg-pinky-200">
+                                <img 
+                                    src="https://images.unsplash.com/photo-1620464003286-a5b0d79f32c2?auto=format&fit=crop&w=700&q=90" 
+                                    alt="Maquillaje con cristales y delineado gráfico" 
+                                    class="w-full h-full object-cover hover:scale-105 transition duration-700"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/500x600/FFD6E4/332429?text=Siren+Eyes';"
+                                >
+                                <span class="absolute bottom-2.5 left-2.5 bg-pinky-400 text-white text-[10px] font-extrabold px-2.5 py-1 rounded-full">💎 Siren & Glitter</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENTO GRID DE ESTILOS EN TENDENCIA -->
+    <section id="bento-trends" class="py-20 bg-hueso-100/90 border-y border-hueso-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+                <div>
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-pinky-100 text-pinky-600 text-xs font-extrabold uppercase tracking-wider mb-2 border border-pinky-200">
+                        Estilos que Dominan el Feed ✨
+                    </span>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-bold text-cocoa-900">Elige tu Estilo & Aprende a Hacerlo</h2>
+                </div>
+
+                <!-- Filtros Rápidos -->
+                <div class="flex flex-wrap gap-2" id="gallery-filters">
+                    <button data-filter="all" class="filter-btn active px-4 py-2 rounded-full text-xs font-extrabold bg-pinky-400 text-white shadow-sm transition">Todos ✨</button>
+                    <button data-filter="baddie" class="filter-btn px-4 py-2 rounded-full text-xs font-extrabold bg-hueso-50 text-cocoa-700 border border-hueso-200 hover:bg-pinky-100 transition">Baddie & Siren 💋</button>
+                    <button data-filter="coquette" class="filter-btn px-4 py-2 rounded-full text-xs font-extrabold bg-hueso-50 text-cocoa-700 border border-hueso-200 hover:bg-pinky-100 transition">Coquette & Douyin 🎀</button>
+                    <button data-filter="clean" class="filter-btn px-4 py-2 rounded-full text-xs font-extrabold bg-hueso-50 text-cocoa-700 border border-hueso-200 hover:bg-pinky-100 transition">Clean Girl 🧊</button>
+                </div>
+            </div>
+
+            <!-- Bento Grid Asimétrico de Imágenes Llamativas -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6" id="gallery-grid">
+                
+                <!-- Tarjeta Destacada Grande: Baddie Glam (7 columnas en desktop) -->
+                <div class="gallery-item md:col-span-7 gloss-shine group relative rounded-[2.2rem] overflow-hidden bg-hueso-50 p-3 border border-pinky-200 soft-shadow cursor-pointer" data-category="baddie" onclick="openImageModal('Cómo Lograr el Estilo Baddie Glam 💋', 'Baddie & Siren 💋', 'https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?auto=format&fit=crop&w=1000&q=90', 'Piel mate-luminosa bien esculpida con contorno frío, delineado alargado tipo siren/cat-eye, pestañas dramáticas y lip combo delineado con gloss.')">
+                    <div class="aspect-[16/11] rounded-[1.7rem] overflow-hidden relative bg-pinky-100">
+                        <img src="https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?auto=format&fit=crop&w=1000&q=90" alt="Estilo Baddie Glam" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" onerror="this.onerror=null;this.src='https://placehold.co/900x600/FFEFF4/332429?text=Baddie+Glam';">
+                        <div class="absolute inset-0 bg-gradient-to-t from-cocoa-900/75 via-cocoa-900/15 to-transparent"></div>
+                        
+                        <div class="absolute top-4 left-4 flex gap-2">
+                            <span class="bg-pinky-400 text-white text-xs font-extrabold px-3.5 py-1.5 rounded-full shadow-md">💋 BADDIE GLAM</span>
+                            <span class="bg-hueso-50/90 backdrop-blur-sm text-cocoa-900 text-xs font-extrabold px-3.5 py-1.5 rounded-full">🔥 Impacto Total</span>
+                        </div>
+
+                        <div class="absolute bottom-5 left-5 right-5 flex items-end justify-between text-white">
+                            <div>
+                                <h3 class="font-serif text-2xl sm:text-3xl font-bold">Baddie Glam: Contorno, Siren Liner & Gloss</h3>
+                                <p class="text-xs sm:text-sm text-hueso-100 mt-1">Piel esculpida, mirada rasgada y labios definidos</p>
+                            </div>
+                            <span class="w-11 h-11 rounded-full bg-hueso-50 text-pinky-500 flex items-center justify-center font-bold shadow-lg group-hover:scale-110 transition shrink-0">
+                                <i class="fa-solid fa-arrow-up-right-from-square text-sm"></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta Mediana: Coquette & Douyin (5 columnas en desktop) -->
+                <div class="gallery-item md:col-span-5 gloss-shine group relative rounded-[2.2rem] overflow-hidden bg-hueso-50 p-3 border border-pinky-200 soft-shadow cursor-pointer" data-category="coquette" onclick="openImageModal('Estilo Coquette & Douyin Fairy 🎀', 'Coquette & Douyin 🎀', 'https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=900&q=90', 'Blush rosita pastel en mejillas y nariz, pestañas separadas efecto muñeca, destellos en lagrimal y labios jugosos en tono fresa o cereza.')">
+                    <div class="aspect-[16/11] md:aspect-auto md:h-full rounded-[1.7rem] overflow-hidden relative bg-pinky-100">
+                        <img src="https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=900&q=90" alt="Estilo Coquette y Douyin" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" onerror="this.onerror=null;this.src='https://placehold.co/700x600/FFEFF4/332429?text=Coquette+Douyin';">
+                        <div class="absolute inset-0 bg-gradient-to-t from-cocoa-900/75 via-transparent to-transparent"></div>
+                        <span class="absolute top-4 left-4 bg-hueso-50/90 backdrop-blur-sm text-cocoa-900 text-xs font-extrabold px-3.5 py-1.5 rounded-full">🎀 Coquette & Fairy</span>
+                        <div class="absolute bottom-5 left-5 right-5 text-white">
+                            <h3 class="font-serif text-2xl font-bold">Coquette & Douyin Fairy</h3>
+                            <p class="text-xs text-hueso-100 mt-1">Rubor rosita, pestañas muñeca y destellos</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fila Inferior del Bento: 3 Tarjetas de 4 columnas -->
+                <div class="gallery-item md:col-span-4 gloss-shine group relative rounded-[2rem] overflow-hidden bg-hueso-50 p-2.5 border border-hueso-200 soft-shadow cursor-pointer" data-category="clean" onclick="openImageModal('Clean Girl & Glass Skin 🧊', 'Clean Girl 🧊', 'https://images.unsplash.com/photo-1594465919760-441fe5908ab0?auto=format&fit=crop&w=800&q=90', 'Piel súper hidratada, skin tint o corrector solo donde hace falta, cejas peinadas hacia arriba con gel y un toque de rubor crema.')">
+                    <div class="aspect-[4/5] rounded-[1.5rem] overflow-hidden relative bg-pinky-100">
+                        <img src="https://images.unsplash.com/photo-1594465919760-441fe5908ab0?auto=format&fit=crop&w=800&q=90" alt="Clean Girl Look" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.onerror=null;this.src='https://placehold.co/600x750/FFEFF4/332429?text=Clean+Girl';">
+                        <span class="absolute top-3 left-3 bg-hueso-50/90 text-cocoa-900 text-xs font-extrabold px-3 py-1 rounded-full">🧊 Clean Girl</span>
+                    </div>
+                    <div class="pt-3.5 pb-1 px-2 flex justify-between items-center">
+                        <div>
+                            <h3 class="font-serif text-lg font-bold text-cocoa-900">Clean Girl Aesthetic</h3>
+                            <p class="text-xs text-cocoa-700">Fresco, natural y sin exceso</p>
+                        </div>
+                        <span class="w-8 h-8 rounded-full bg-pinky-100 text-pinky-500 flex items-center justify-center group-hover:bg-pinky-400 group-hover:text-white transition"><i class="fa-solid fa-plus text-xs"></i></span>
+                    </div>
+                </div>
+
+                <div class="gallery-item md:col-span-4 gloss-shine group relative rounded-[2rem] overflow-hidden bg-hueso-50 p-2.5 border border-hueso-200 soft-shadow cursor-pointer" data-category="coquette" onclick="openImageModal('Soft Pink & Strawberry Blush 🍓', 'Coquette & Douyin 🎀', 'https://images.unsplash.com/photo-1588516903720-8ceb67f9ef84?auto=format&fit=crop&w=800&q=90', 'Mejillas en tono rosa fresa o durazno, pecas suaves con lápiz café claro y labios jugosos con aroma dulce.')">
+                    <div class="aspect-[4/5] rounded-[1.5rem] overflow-hidden relative bg-pinky-100">
+                        <img src="https://images.unsplash.com/photo-1588516903720-8ceb67f9ef84?auto=format&fit=crop&w=800&q=90" alt="Strawberry Blush Look" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.onerror=null;this.src='https://placehold.co/600x750/FFEFF4/332429?text=Strawberry+Blush';">
+                        <span class="absolute top-3 left-3 bg-pinky-400 text-white text-xs font-extrabold px-3 py-1 rounded-full">🍓 Strawberry</span>
+                    </div>
+                    <div class="pt-3.5 pb-1 px-2 flex justify-between items-center">
+                        <div>
+                            <h3 class="font-serif text-lg font-bold text-cocoa-900">Strawberry & Pink Blush</h3>
+                            <p class="text-xs text-cocoa-700">Dulce, luminoso y súper cute</p>
+                        </div>
+                        <span class="w-8 h-8 rounded-full bg-pinky-100 text-pinky-500 flex items-center justify-center group-hover:bg-pinky-400 group-hover:text-white transition"><i class="fa-solid fa-plus text-xs"></i></span>
+                    </div>
+                </div>
+
+                <div class="gallery-item md:col-span-4 gloss-shine group relative rounded-[2rem] overflow-hidden bg-hueso-50 p-2.5 border border-hueso-200 soft-shadow cursor-pointer" data-category="baddie" onclick="openImageModal('Party Glitter & Crystal Liner 💎', 'Baddie & Siren 💋', 'https://images.unsplash.com/photo-1620464003286-a5b0d79f32c2?auto=format&fit=crop&w=800&q=90', 'Delineado gráfico o ahumado suave con brillos y cristales para destacar en fiestas, conciertos o salidas de noche.')">
+                    <div class="aspect-[4/5] rounded-[1.5rem] overflow-hidden relative bg-pinky-100">
+                        <img src="https://images.unsplash.com/photo-1620464003286-a5b0d79f32c2?auto=format&fit=crop&w=800&q=90" alt="Party Glitter Look" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.onerror=null;this.src='https://placehold.co/600x750/FFEFF4/332429?text=Party+Glitter';">
+                        <span class="absolute top-3 left-3 bg-hueso-50/90 text-cocoa-900 text-xs font-extrabold px-3 py-1 rounded-full">💎 Night Out</span>
+                    </div>
+                    <div class="pt-3.5 pb-1 px-2 flex justify-between items-center">
+                        <div>
+                            <h3 class="font-serif text-lg font-bold text-cocoa-900">Party Glitter & Crystals</h3>
+                            <p class="text-xs text-cocoa-700">Ideal para fotos con flash</p>
+                        </div>
+                        <span class="w-8 h-8 rounded-full bg-pinky-100 text-pinky-500 flex items-center justify-center group-hover:bg-pinky-400 group-hover:text-white transition"><i class="fa-solid fa-plus text-xs"></i></span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- NUEVA SECCIÓN: GUÍA INTERACTIVA PASO A PASO POR ESTILO -->
+    <section id="paso-a-paso" class="py-20 bg-hueso-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-pinky-100 text-pinky-600 text-xs font-extrabold uppercase tracking-wider mb-2 border border-pinky-200">
+                    Tutorial Escrito 💄
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-cocoa-900">Cómo Maquillarte Paso a Paso</h2>
+                <p class="text-cocoa-700 text-sm sm:text-base mt-2">Selecciona un estilo para ver los 4 pasos clave y el tip secreto para que quede increíble.</p>
+            </div>
+
+            <!-- Pestañas de Estilos -->
+            <div class="flex flex-wrap justify-center gap-2.5 mb-8" id="style-tabs">
+                <button data-style="baddie" class="style-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-extrabold bg-pinky-400 text-white shadow-md transition">💋 Baddie Glam</button>
+                <button data-style="coquette" class="style-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-extrabold bg-hueso-100 text-cocoa-700 border border-pinky-200 hover:bg-pinky-100 transition">🎀 Coquette</button>
+                <button data-style="douyin" class="style-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-extrabold bg-hueso-100 text-cocoa-700 border border-pinky-200 hover:bg-pinky-100 transition">🧚‍♀️ Douyin Fairy</button>
+                <button data-style="clean" class="style-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-extrabold bg-hueso-100 text-cocoa-700 border border-pinky-200 hover:bg-pinky-100 transition">🧊 Clean Girl</button>
+            </div>
+
+            <!-- Contenedor del Tutorial Activo -->
+            <div id="tutorial-card" class="bg-hueso-100 rounded-[2.2rem] p-6 sm:p-10 border border-pinky-200 soft-shadow">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-hueso-200">
+                    <div>
+                        <span id="tut-badge" class="inline-block px-3 py-1 rounded-full bg-pinky-100 text-pinky-600 text-xs font-extrabold mb-1">ESTILO BADDIE</span>
+                        <h3 id="tut-title" class="font-serif text-2xl sm:text-3xl font-bold text-cocoa-900">Baddie Glam: Piel Definida & Siren Eyes</h3>
+                    </div>
+                    <div id="tut-pro-tip" class="bg-pinky-100/90 border border-pinky-200 px-4 py-3 rounded-2xl max-w-sm text-xs text-cocoa-900 font-semibold">
+                        ✨ <strong>Tip Pro:</strong> Sella solo la zona T y bajo los ojos con polvo suelto para mantener el pómulo jugoso.
+                    </div>
+                </div>
+
+                <!-- 4 Pasos -->
+                <div id="tut-steps" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-7">
+                    <!-- Se llena con JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NUEVA SECCIÓN INTERACTIVA: QUIZ "¿CUÁL ES TU MAKEUP AESTHETIC?" -->
+    <section id="quiz" class="py-20 bg-hueso-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-br from-pinky-100 via-hueso-100 to-pinky-200/70 rounded-[2.5rem] p-6 sm:p-12 border border-pinky-200 soft-shadow text-center relative overflow-hidden">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-hueso-50 text-pinky-600 text-xs font-extrabold uppercase tracking-wider mb-3 border border-pinky-200">
+                    Test Interactivo 🔮
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-cocoa-900">¿Cuál es tu Makeup Aesthetic ideal?</h2>
+                <p class="text-cocoa-700 text-sm sm:text-base mt-2 max-w-lg mx-auto">Elige tu plan favorito y te decimos qué look y lip combo te queda 10/10.</p>
+
+                <!-- Opciones del Quiz -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-8" id="quiz-options">
+                    <button onclick="showQuizResult('clean')" class="bg-hueso-50 hover:bg-pinky-50 border-2 border-pinky-200 hover:border-pinky-400 p-5 rounded-3xl transition transform hover:-translate-y-1 text-center group">
+                        <span class="text-3xl block mb-2 group-hover:scale-110 transition">🧋</span>
+                        <h3 class="font-serif font-bold text-cocoa-900 text-base">Iced Matcha & Clases</h3>
+                        <p class="text-xs text-cocoa-700 mt-1">Algo rápido, fresco y natural</p>
+                    </button>
+
+                    <button onclick="showQuizResult('coquette')" class="bg-hueso-50 hover:bg-pinky-50 border-2 border-pinky-200 hover:border-pinky-400 p-5 rounded-3xl transition transform hover:-translate-y-1 text-center group">
+                        <span class="text-3xl block mb-2 group-hover:scale-110 transition">🎀</span>
+                        <h3 class="font-serif font-bold text-cocoa-900 text-base">Brunch & Fotos Cute</h3>
+                        <p class="text-xs text-cocoa-700 mt-1">Mucho blush rosita y brillo</p>
+                    </button>
+
+                    <button onclick="showQuizResult('baddie')" class="bg-hueso-50 hover:bg-pinky-50 border-2 border-pinky-200 hover:border-pinky-400 p-5 rounded-3xl transition transform hover:-translate-y-1 text-center group">
+                        <span class="text-3xl block mb-2 group-hover:scale-110 transition">💋</span>
+                        <h3 class="font-serif font-bold text-cocoa-900 text-base">Baddie Night Out</h3>
+                        <p class="text-xs text-cocoa-700 mt-1">Delineado, contorno y gloss</p>
+                    </button>
+                </div>
+
+                <!-- Resultado Dinámico del Quiz -->
+                <div id="quiz-result" class="hidden mt-8 bg-hueso-50/95 backdrop-blur-md rounded-3xl p-6 border border-pinky-300 text-left flex flex-col sm:flex-row items-center gap-6 shadow-lg">
+                    <img id="quiz-res-img" src="" alt="Resultado Vibe" class="w-28 h-28 sm:w-32 sm:h-32 rounded-2xl object-cover shrink-0 bg-pinky-100">
+                    <div>
+                        <span class="text-[11px] font-extrabold uppercase tracking-wider text-pinky-500">Tu Match Perfecto ✨</span>
+                        <h3 id="quiz-res-title" class="font-serif text-2xl font-bold text-cocoa-900 mt-0.5"></h3>
+                        <p id="quiz-res-desc" class="text-xs sm:text-sm text-cocoa-700 mt-1.5 leading-relaxed"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Video Tutoriales (Formato Vertical Tipo TikTok / Reels GRWM) -->
+    <section id="grwm" class="py-20 bg-pinky-100/50 border-t border-pinky-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                <div>
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-hueso-50 text-pinky-600 text-xs font-extrabold uppercase tracking-wider mb-2 border border-pinky-200">
+                        Reels & TikToks 🎥
+                    </span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-cocoa-900">GRWM & Tutoriales en 45 Segundos</h2>
+                </div>
+                <p class="text-cocoa-700 max-w-md text-sm font-medium">
+                    Pasa el cursor para previsualizar o da clic para ver el video completo con los tips.
+                </p>
+            </div>
+
+            <!-- Grid de Videos Verticales (9:16 Reels Style) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Reel 1 -->
+                <div class="bg-hueso-50 rounded-[2rem] p-2.5 border border-pinky-200 soft-shadow flex flex-col">
+                    <div class="relative aspect-[9/14] rounded-[1.5rem] bg-pinky-200 overflow-hidden group cursor-pointer" onclick="openVideoModal('Juicy Lip Combo Viral de TikTok 💋', 'https://assets.mixkit.co/videos/preview/mixkit-young-woman-applying-lip-gloss-39884-large.mp4', 'Delinea ligeramente por fuera del arco de cupido con tono café suave, rellena con tinta rosada y sella con lip oil.')">
+                        <video class="w-full h-full object-cover group-hover:scale-105 transition duration-500" muted loop playsinline onmouseover="this.play()" onmouseout="this.pause()">
+                            <source src="https://assets.mixkit.co/videos/preview/mixkit-young-woman-applying-lip-gloss-39884-large.mp4" type="video/mp4">
+                        </video>
+                        <div class="absolute inset-0 bg-gradient-to-t from-cocoa-900/75 via-transparent to-cocoa-900/10 flex flex-col justify-between p-4">
+                            <div class="flex justify-between items-center">
+                                <span class="bg-pinky-400 text-white text-[10px] px-2.5 py-1 rounded-full font-extrabold">🔥 1.4M VIEWS</span>
+                                <span class="bg-cocoa-900/60 backdrop-blur-xs text-white text-[11px] px-2 py-0.5 rounded-full">0:45</span>
+                            </div>
+                            <div class="text-white">
+                                <div class="w-10 h-10 rounded-full bg-hueso-50/95 text-pinky-500 flex items-center justify-center shadow-md mb-2.5 group-hover:scale-110 transition">
+                                    <i class="fa-solid fa-play text-sm ml-0.5"></i>
+                                </div>
+                                <h3 class="font-serif text-base font-bold leading-snug">Juicy Lip Combo paso a paso 🍒</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reel 2 -->
+                <div class="bg-hueso-50 rounded-[2rem] p-2.5 border border-pinky-200 soft-shadow flex flex-col">
+                    <div class="relative aspect-[9/14] rounded-[1.5rem] bg-pinky-200 overflow-hidden group cursor-pointer" onclick="openVideoModal('Blush Lifting con Brocha Fluffy 🍑', 'https://assets.mixkit.co/videos/preview/mixkit-woman-applying-makeup-with-a-brush-39878-large.mp4', 'Coloca 2 puntitos de rubor líquido en la parte alta del pómulo y difumina hacia la sien para levantar la mirada.')">
+                        <video class="w-full h-full object-cover group-hover:scale-105 transition duration-500" muted loop playsinline onmouseover="this.play()" onmouseout="this.pause()">
+                            <source src="https://assets.mixkit.co/videos/preview/mixkit-woman-applying-makeup-with-a-brush-39878-large.mp4" type="video/mp4">
+                        </video>
+                        <div class="absolute inset-0 bg-gradient-to-t from-cocoa-900/75 via-transparent to-cocoa-900/10 flex flex-col justify-between p-4">
+                            <div class="flex justify-between items-center">
+                                <span class="bg-hueso-50 text-cocoa-900 text-[10px] px-2.5 py-1 rounded-full font-extrabold">🎀 COQUETTE</span>
+                                <span class="bg-cocoa-900/60 backdrop-blur-xs text-white text-[11px] px-2 py-0.5 rounded-full">0:58</span>
+                            </div>
+                            <div class="text-white">
+                                <div class="w-10 h-10 rounded-full bg-hueso-50/95 text-pinky-500 flex items-center justify-center shadow-md mb-2.5 group-hover:scale-110 transition">
+                                    <i class="fa-solid fa-play text-sm ml-0.5"></i>
+                                </div>
+                                <h3 class="font-serif text-base font-bold leading-snug">Blush Lifting que sí favorece 🍓</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reel 3 -->
+                <div class="bg-hueso-50 rounded-[2rem] p-2.5 border border-pinky-200 soft-shadow flex flex-col">
+                    <div class="relative aspect-[9/14] rounded-[1.5rem] bg-pinky-200 overflow-hidden group cursor-pointer" onclick="openVideoModal('Glitter Eyes Tipo Hada en 1 Minuto ✨', 'https://assets.mixkit.co/videos/preview/mixkit-girl-applying-eye-shadow-makeup-39881-large.mp4', 'Usa la yema de tu dedo anular para presionar sombra shimmer rosada en el centro del párpado y lagrimal.')">
+                        <video class="w-full h-full object-cover group-hover:scale-105 transition duration-500" muted loop playsinline onmouseover="this.play()" onmouseout="this.pause()">
+                            <source src="https://assets.mixkit.co/videos/preview/mixkit-girl-applying-eye-shadow-makeup-39881-large.mp4" type="video/mp4">
+                        </video>
+                        <div class="absolute inset-0 bg-gradient-to-t from-cocoa-900/75 via-transparent to-cocoa-900/10 flex flex-col justify-between p-4">
+                            <div class="flex justify-between items-center">
+                                <span class="bg-hueso-50 text-cocoa-900 text-[10px] px-2.5 py-1 rounded-full font-extrabold">✨ DOUYIN</span>
+                                <span class="bg-cocoa-900/60 backdrop-blur-xs text-white text-[11px] px-2 py-0.5 rounded-full">0:39</span>
+                            </div>
+                            <div class="text-white">
+                                <div class="w-10 h-10 rounded-full bg-hueso-50/95 text-pinky-500 flex items-center justify-center shadow-md mb-2.5 group-hover:scale-110 transition">
+                                    <i class="fa-solid fa-play text-sm ml-0.5"></i>
+                                </div>
+                                <h3 class="font-serif text-base font-bold leading-snug">Ojos con destellos de hada 🧚‍♀️</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reel 4 -->
+                <div class="bg-hueso-50 rounded-[2rem] p-2.5 border border-pinky-200 soft-shadow flex flex-col">
+                    <div class="relative aspect-[9/14] rounded-[1.5rem] bg-pinky-200 overflow-hidden group cursor-pointer" onclick="openVideoModal('GRWM: Rutina Aesthetic antes de Salir 🪞', 'https://assets.mixkit.co/videos/preview/mixkit-young-woman-putting-on-lipstick-in-front-of-mirror-39883-large.mp4', 'Arréglate conmigo usando solo 5 productos básicos para verte arreglada, fresca y con glow natural.')">
+                        <video class="w-full h-full object-cover group-hover:scale-105 transition duration-500" muted loop playsinline onmouseover="this.play()" onmouseout="this.pause()">
+                            <source src="https://assets.mixkit.co/videos/preview/mixkit-young-woman-putting-on-lipstick-in-front-of-mirror-39883-large.mp4" type="video/mp4">
+                        </video>
+                        <div class="absolute inset-0 bg-gradient-to-t from-cocoa-900/75 via-transparent to-cocoa-900/10 flex flex-col justify-between p-4">
+                            <div class="flex justify-between items-center">
+                                <span class="bg-pinky-400 text-white text-[10px] px-2.5 py-1 rounded-full font-extrabold">🪞 GRWM</span>
+                                <span class="bg-cocoa-900/60 backdrop-blur-xs text-white text-[11px] px-2 py-0.5 rounded-full">1:12</span>
+                            </div>
+                            <div class="text-white">
+                                <div class="w-10 h-10 rounded-full bg-hueso-50/95 text-pinky-500 flex items-center justify-center shadow-md mb-2.5 group-hover:scale-110 transition">
+                                    <i class="fa-solid fa-play text-sm ml-0.5"></i>
+                                </div>
+                                <h3 class="font-serif text-base font-bold leading-snug">GRWM: 5 productos y lista 🎀</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Texturas & Swatches Virales -->
+    <section id="virales" class="py-20 bg-hueso-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-pinky-100 text-pinky-600 text-xs font-extrabold uppercase tracking-wider mb-2">
+                    Swatches & Texturas 🍓
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-cocoa-900">Los Favoritos de Nuestra Cosmetiquera</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Producto 1 -->
+                <div class="gloss-shine bg-hueso-100 border border-pinky-200/80 rounded-[1.8rem] p-3.5 hover:shadow-xl transition group">
+                    <div class="aspect-square rounded-[1.3rem] overflow-hidden bg-pinky-50 mb-3.5 relative">
+                        <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=700&q=90" alt="Jelly Lip Oil" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.onerror=null;this.src='https://placehold.co/500x500/FFD6E4/332429?text=Lip+Oil';">
+                        <span class="absolute top-2.5 left-2.5 bg-pinky-400 text-white text-[11px] font-extrabold px-2.5 py-0.5 rounded-full">10/10 ⭐</span>
+                    </div>
+                    <p class="text-[11px] font-extrabold text-pinky-500 uppercase">Lip Oil</p>
+                    <h3 class="font-serif font-bold text-lg text-cocoa-900">Strawberry Milk Lip Oil</h3>
+                    <p class="text-xs text-cocoa-700 mt-1">Brillo espejo jugoso con aroma dulce y cero pegajoso.</p>
+                    <div class="mt-4 pt-3 border-t border-hueso-200 flex items-center justify-between">
+                        <span class="text-xs font-bold text-cocoa-700">Tono: Pink Sugar</span>
+                        <button onclick="showToast('¡Guardado en tu Wishlist, bestie! 🎀')" class="bg-pinky-100 hover:bg-pinky-400 text-pinky-600 hover:text-white px-3.5 py-1.5 rounded-full text-xs font-extrabold transition flex items-center gap-1">
+                            <i class="fa-solid fa-heart"></i> Guardar
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="gloss-shine bg-hueso-100 border border-pinky-200/80 rounded-[1.8rem] p-3.5 hover:shadow-xl transition group">
+                    <div class="aspect-square rounded-[1.3rem] overflow-hidden bg-pinky-50 mb-3.5 relative">
+                        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=90" alt="Dewy Liquid Blush" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.onerror=null;this.src='https://placehold.co/500x500/FFD6E4/332429?text=Liquid+Blush';">
+                        <span class="absolute top-2.5 left-2.5 bg-hueso-50 text-cocoa-900 text-[11px] font-extrabold px-2.5 py-0.5 rounded-full">Viral 🔥</span>
+                    </div>
+                    <p class="text-[11px] font-extrabold text-pinky-500 uppercase">Liquid Blush</p>
+                    <h3 class="font-serif font-bold text-lg text-cocoa-900">Cloud Baby Liquid Blush</h3>
+                    <p class="text-xs text-cocoa-700 mt-1">Textura crema-gel súper fácil de difuminar con dedos.</p>
+                    <div class="mt-4 pt-3 border-t border-hueso-200 flex items-center justify-between">
+                        <span class="text-xs font-bold text-cocoa-700">Tono: Coquette</span>
+                        <button onclick="showToast('¡Guardado en tu Wishlist, bestie! 🎀')" class="bg-pinky-100 hover:bg-pinky-400 text-pinky-600 hover:text-white px-3.5 py-1.5 rounded-full text-xs font-extrabold transition flex items-center gap-1">
+                            <i class="fa-solid fa-heart"></i> Guardar
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Producto 3 -->
+                <div class="gloss-shine bg-hueso-100 border border-pinky-200/80 rounded-[1.8rem] p-3.5 hover:shadow-xl transition group">
+                    <div class="aspect-square rounded-[1.3rem] overflow-hidden bg-pinky-50 mb-3.5 relative">
+                        <img src="https://images.unsplash.com/photo-1631730486784-5456119f69ae?auto=format&fit=crop&w=700&q=90" alt="Halo Glow" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.onerror=null;this.src='https://placehold.co/500x500/FFD6E4/332429?text=Glow+Drops';">
+                    </div>
+                    <p class="text-[11px] font-extrabold text-pinky-500 uppercase">Glow Filter</p>
+                    <h3 class="font-serif font-bold text-lg text-cocoa-900">Glass Skin Serum Drops</h3>
+                    <p class="text-xs text-cocoa-700 mt-1">Iluminador líquido tono perla hueso para brillo natural.</p>
+                    <div class="mt-4 pt-3 border-t border-hueso-200 flex items-center justify-between">
+                        <span class="text-xs font-bold text-cocoa-700">Tono: Pearl Hueso</span>
+                        <button onclick="showToast('¡Guardado en tu Wishlist, bestie! 🎀')" class="bg-pinky-100 hover:bg-pinky-400 text-pinky-600 hover:text-white px-3.5 py-1.5 rounded-full text-xs font-extrabold transition flex items-center gap-1">
+                            <i class="fa-solid fa-heart"></i> Guardar
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Producto 4 -->
+                <div class="gloss-shine bg-hueso-100 border border-pinky-200/80 rounded-[1.8rem] p-3.5 hover:shadow-xl transition group">
+                    <div class="aspect-square rounded-[1.3rem] overflow-hidden bg-pinky-50 mb-3.5 relative">
+                        <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=700&q=90" alt="Fairy Glitter" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.onerror=null;this.src='https://placehold.co/500x500/FFD6E4/332429?text=Fairy+Glitter';">
+                        <span class="absolute top-2.5 left-2.5 bg-pinky-400 text-white text-[11px] font-extrabold px-2.5 py-0.5 rounded-full">New ✨</span>
+                    </div>
+                    <p class="text-[11px] font-extrabold text-pinky-500 uppercase">Glitter Gel</p>
+                    <h3 class="font-serif font-bold text-lg text-cocoa-900">Fairy Dust Shimmer Pot</h3>
+                    <p class="text-xs text-cocoa-700 mt-1">Destellos tipo cristal para ojos, mejillas y clavículas.</p>
+                    <div class="mt-4 pt-3 border-t border-hueso-200 flex items-center justify-between">
+                        <span class="text-xs font-bold text-cocoa-700">Tono: Pixie Pink</span>
+                        <button onclick="showToast('¡Guardado en tu Wishlist, bestie! 🎀')" class="bg-pinky-100 hover:bg-pinky-400 text-pinky-600 hover:text-white px-3.5 py-1.5 rounded-full text-xs font-extrabold transition flex items-center gap-1">
+                            <i class="fa-solid fa-heart"></i> Guardar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Cute -->
+    <footer class="bg-hueso-100 text-cocoa-700 py-12 border-t border-hueso-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-2">
+                <span class="text-xl">🎀</span>
+                <span class="font-serif text-xl font-bold text-cocoa-900">glow<span class="text-pinky-500 italic">bestie</span></span>
+            </div>
+            <p class="text-xs sm:text-sm text-center font-medium">
+                Hecho con amor y mucho gloss ✨ © 2026 Glow Bestie Club.
+        // Tutoriales Paso a Paso por Estilo (con imagen y video por cada paso)
+        const tutorialsData = {
+            baddie: {
+                badge: "ESTILO BADDIE GLAM 💋",
+                title: "Cómo Hacer un Maquillaje Baddie Limpio y Potente",
+                tip: "✨ Tip Pro: Difumina el contorno hacia arriba (nunca hacia abajo) para dar efecto lifting inmediato.",
+                steps: [
+                    {
+                        step: "01",
+                        title: "Base & Contorno",
+                        desc: "Aplica base de cobertura media, contornea pómulos, frente y mandíbula en tono frío y limpia debajo con corrector claro.",
+                        img: "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=85",
+                        video: "https://assets.mixkit.co/videos/preview/mixkit-woman-applying-makeup-with-a-brush-39878-large.mp4",
+                        videoTitle: "Baddie Paso 01: Base & Contorno Esculpido 💋"
+                    },
+                    {
+                        step: "02",
+                        title: "Siren Liner",
+                        desc: "Haz un delineado alargado desde el lagrimal y alarga el rabillo exterior hacia afuera sin hacerlo demasiado grueso.",
+                        img: "https://images.unsplash.com/photo-1620464003286-a5b0d79f32c2?auto=format&fit=crop&w=600&q=85",
+                        video: "https://assets.mixkit.co/videos/preview/mixkit-girl-applying-eye-shadow-makeup-39881-large.mp4",
+                        videoTitle: "Baddie Paso 02: Delineado Siren / Cat-Eye ✨"
+                    },
+                    {
+                        step: "03",
+                        title: "Pestañas & Blush",
+                        desc: "Usa pestañas postizas con efecto rasgado o mucha máscara y aplica rubor cálido o rosita en la parte alta.",
+                        img: "https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?auto=format&fit=crop&w=600&q=85",
+                        video: "https://assets.mixkit.co/videos/preview/mixkit-woman-applying-makeup-with-a-brush-39878-large.mp4",
+                        videoTitle: "Baddie Paso 03: Pestañas & Blush Lifting 🔥"
+                    },
+                    {
+                        step: "04",
+                        title: "Baddie Lip Combo",
+                        desc: "Delinea los labios ligeramente por fuera con lápiz café/mauve, difumina hacia adentro y pon gloss transparente o cereza.",
+                        img: "https://images.unsplash.com/photo-1619451334792-150fd785ee74?auto=format&fit=crop&w=600&q=85",
+                        video: "https://assets.mixkit.co/videos/preview/mixkit-young-woman-applying-lip-gloss-39884-large.mp4",
+                        videoTitle: "Baddie Paso 04: Lip Combo & Gloss Espejo 🍒"
+                    }
+                ]
+            },
+            coquette: {
+                badge: "ESTILO COQUETTE 🎀",
+                title: "Cómo Lograr el Look Coquette Dulce y Romántico",
+                tip: "🎀 Tip Pro: Menos contorno oscuro y más rubor rosita pastel en mejillas y punta de la nariz.",
+                steps: [
+                    {
+                        step: "01",
+                        title: "Piel Jugosa",
+                        desc: "Prepara la piel con hidratante en crema y usa corrector luminoso solo en ojeras y centro del rostro.",
+                        img: "https://images.unsplash.com/photo-1631730486784-5456119f69ae?auto=format&fit=crop&w=600&q=85",
+                        video: "https://assets.mixkit.co/videos/preview/mixkit-woman-applying-makeup-with-a-brush-39878-large.mp4",
+                        videoTitle: "Coquette Paso 01: Piel Jugosa & Luminosa 🧊"
+                    },
+                    {
+                        step: "02",
+                        title: "Blush Rosita Clave",
+                        desc: "Pon rubor líquido rosa bebé en manzanas de las mejillas y difumina suavemente con esponja o brocha.",
+                        img: "https://images.unsplash.com/photo-1588516903720-8ceb67f9ef84?auto=format&fit=crop&w=600&q=85",
+                        video: "https://assets.mixkit.co/videos/preview/mixkit-woman-applying-makeup-with-a-brush-39878-large.mp4",
+                        videoTitle: "Coquette Paso 02: Blush Rosita Pastel 🍓"
+                    },
+                    {
+                        step: "03",
+                        title: "Mirada Tierna",
+                        desc: "Aplica sombra satinada rosada o color hueso en el párpado y riza muy bien las pestañas con máscara.",
+                        img: "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=600&q=85",
+                        video: "https://assets.mixkit.co/videos/preview/mixkit-girl-applying-eye-shadow-makeup-39881-large.mp4",
+                        videoTitle: "Coquette Paso 03: Sombras Rositas & Pestañas 🎀"
+                    },
+                    {
+                        step: "04",
+                        title: "Labios Fresa",
+                        desc: "Usa una tinta labial rosada suave y encima un lip oil con brillo para ese acabado dulce y fresco.",
+                        img: "https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=600&q=85",
+                        video: "https://assets.mixkit.co/videos/preview/mixkit-young-woman-applying-lip-gloss-39884-large.mp4",
+                        videoTitle: "Coquette Paso 04: Labios Fresa con Lip Oil 🍓"
+                    }
+                ]
+            },
+            douyin: {
+                badge: "ESTILO DOUYIN FAIRY 🧚‍♀️",
+                title: "Cómo Recrear el Maquillaje Douyin Viral",
+                tip: "🧚‍♀️ Tip Pro: Marca sutilmente el aegyo-sal (bolsita bajo el ojo) con sombra rosita y un puntito de brillo.",
+                steps: [
+                    {
+                        step: "01",
+                        title: "Porcelana Luminosa",
+                        desc: "Logra una piel suave y mate-luminosa con polvo traslúcido fino en zonas de brillo.",
+                        img: "https://images.unsplash.com/photo-1594465919760-441fe5908ab0?auto=format&fit=crop&w=600&q=85",
+                        video: "https://assets.mixkit.co/videos/preview/mixkit-woman-applying-makeup-with-a-brush-39878-large.mp4",
+                        videoTitle: "Douyin Paso 01: Acabado Porcelana Suave ✨"
+                    },
+                    {
+                        step: "02",
+                        title: "Fairy Blush",
+                        desc: "Aplica rubor rosita bajo los ojos y conectando con las mejillas para un aire juvenil y de hada.",
+                        img: "https://images.unsplash.com/photo-1588516903720-8ceb67f9ef84?auto=format&fit=crop&w=600&q=85",
+                        video: "https://assets.mixkit.co/videos/preview/mixkit-woman-applying-makeup-with-a-brush-39878-large.mp4",
+                        videoTitle: "Douyin Paso 02: Fairy Blush bajo los Ojos 🧚‍♀️"
+                    },
+                    {
+                        step: "03",
+                        title: "Pestañas Agrupadas",
+                        desc: "Separa o agrupa las pestañas inferiores y superiores en pequeños picos y añade glitter fino en el centro.",
+                        img: "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=600&q=85",
+                        video: "https://assets.mixkit.co/videos/preview/mixkit-girl-applying-eye-shadow-makeup-39881-large.mp4",
+                        videoTitle: "Douyin Paso 03: Glitter & Pestañas Manga 💎"
+                    },
+                    {
+                        step: "04",
+                        title: "Jelly Lips",
+                        desc: "Difumina el color labial hacia el centro y aplica gloss tipo gelatina para dar volumen visual.",
+                        img: "https://images.unsplash.com/photo-1619451334792-150fd785ee74?auto=format&fit=crop&w=600&q=85",
+                        video: "https://assets.mixkit.co/videos/preview/mixkit-young-woman-applying-lip-gloss-39884-large.mp4",
+                        videoTitle: "Douyin Paso 04: Jelly Lips Efecto Gelatina 🍒"
+                    }
+                ]
+            },
+            clean: {
+                badge: "ESTILO CLEAN GIRL 🧊",
+                title: "Cómo Hacer el Clean Girl Makeup en 10 Minutos",
+                tip: "🧊 Tip Pro: La clave está en que se vea tu piel real, hidratada y sin bordes duros.",
+                steps: [
+                    {
+                        step: "01",
+                        title: "Prep & Glow",
+                        desc: "Hidrata bien tu piel y aplica unas gotas iluminadoras tono hueso o perla en pómulos altos.",
+                        img: "https://images.unsplash.com/photo-1631730486784-5456119f69ae?auto=format&fit=crop&w=600&q=85",
+                        video: "https://assets.mixkit.co/videos/preview/mixkit-woman-applying-makeup-with-a-brush-39878-large.mp4",
+                        videoTitle: "Clean Girl Paso 01: Hidratación & Glow Drops 🧊"
+                    },
+                    {
+                        step: "02",
+                        title: "Cejas Peinadas",
+                        desc: "Cepilla tus cejas hacia arriba con gel fijador y rellena solo los huequitos con trazo suave.",
+                        img: "https://images.unsplash.com/photo-1594465919760-441fe5908ab0?auto=format&fit=crop&w=600&q=85",
+                        video: "https://assets.mixkit.co/videos/preview/mixkit-girl-applying-eye-shadow-makeup-39881-large.mp4",
+                        videoTitle: "Clean Girl Paso 02: Cejas Peinadas con Gel ✨"
+                    },
+                    {
+                        step: "03",
+                        title: "Toque de Color",
+                        desc: "Pon un poco de corrector y rubor en crema difuminado con los dedos para un acabado natural.",
+                        img: "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=85",
+                        video: "https://assets.mixkit.co/videos/preview/mixkit-woman-applying-makeup-with-a-brush-39878-large.mp4",
+                        videoTitle: "Clean Girl Paso 03: Toque de Rubor en Crema 🍓"
+                    },
+                    {
+                        step: "04",
+                        title: "Bálsamo Hidratante",
+                        desc: "Termina con bálsamo o aceite labial hidratante y una capa ligera de máscara de pestañas.",
+                        img: "https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=600&q=85",
+                        video: "https://assets.mixkit.co/videos/preview/mixkit-young-woman-applying-lip-gloss-39884-large.mp4",
+                        videoTitle: "Clean Girl Paso 04: Bálsamo & Pestañas Naturales 🎀"
+                    }
+                ]
+            }
+        };
+
+        function selectTutorialStyle(styleKey) {
+            const data = tutorialsData[styleKey];
+            if (!data) return;
+
+            document.querySelectorAll('.style-tab').forEach(tab => {
+                const isSelected = tab.getAttribute('data-style') === styleKey;
+                tab.classList.toggle('bg-pinky-400', isSelected);
+                tab.classList.toggle('text-white', isSelected);
+                tab.classList.toggle('shadow-md', isSelected);
+                tab.classList.toggle('bg-hueso-100', !isSelected);
+                tab.classList.toggle('text-cocoa-700', !isSelected);
+                tab.classList.toggle('border', !isSelected);
+                tab.classList.toggle('border-pinky-200', !isSelected);
+            });
+
+            document.getElementById('tut-badge').textContent = data.badge;
+            document.getElementById('tut-title').textContent = data.title;
+            document.getElementById('tut-pro-tip').innerHTML = data.tip;
+
+            const stepsContainer = document.getElementById('tut-steps');
+            stepsContainer.innerHTML = data.steps.map(s => `
+                <div class="bg-hueso-50 rounded-3xl p-3.5 border border-pinky-200/80 flex flex-col justify-between shadow-sm hover:shadow-md transition">
+                    <div>
+                        <div class="aspect-[4/3] rounded-2xl overflow-hidden bg-pinky-100 mb-3.5 relative group">
+                            <img src="${s.img}" alt="${s.title}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.onerror=null;this.src='https://placehold.co/600x450/FFD6E4/332429?text=Paso+${s.step}';">
+                            <span class="absolute top-2.5 left-2.5 text-[11px] font-extrabold text-white bg-pinky-400 px-2.5 py-0.5 rounded-full shadow-xs">PASO ${s.step}</span>
+                            <button
+                                onclick="openVideoModal('${s.videoTitle.replace(/'/g, "\\'")}', '${s.video}', '${s.desc.replace(/'/g, "\\'")}')"
+                                class="absolute bottom-2.5 right-2.5 bg-hueso-50/95 hover:bg-pinky-400 text-cocoa-900 hover:text-white text-[11px] font-extrabold px-3 py-1.5 rounded-full shadow-md flex items-center gap-1.5 transition"
+                                title="Ver video de este paso"
+                            >
+                                <i class="fa-solid fa-play text-[10px]"></i>
+                                <span>Video</span>
+                            </button>
+                        </div>
+                        <h4 class="font-serif font-bold text-lg text-cocoa-900 px-1">${s.title}</h4>
+                        <p class="text-xs text-cocoa-700 mt-1.5 px-1 leading-relaxed">${s.desc}</p>
+                    </div>
+                    <div class="mt-3 pt-2.5 px-1 border-t border-hueso-200 flex items-center justify-between">
+                        <button
+                            onclick="openImageModal('${s.title.replace(/'/g, "\\'")} (Paso ${s.step})', '${data.badge}', '${s.img}', '${s.desc.replace(/'/g, "\\'")}')"
+                            class="text-[11px] font-extrabold text-pinky-500 hover:text-pinky-600 transition"
+                        >
+                            Ampliar foto 🔍
+                        </button>
+                        <button
+                            onclick="openVideoModal('${s.videoTitle.replace(/'/g, "\\'")}', '${s.video}', '${s.desc.replace(/'/g, "\\'")}')"
+                            class="text-[11px] font-extrabold text-cocoa-900 hover:text-pinky-500 transition flex items-center gap-1"
+                        >
+                            <i class="fa-solid fa-circle-play text-pinky-400"></i> Ver clip
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        document.querySelectorAll('.style-tab').forEach(tab => {
+            tab.addEventListener('click', () => selectTutorialStyle(tab.getAttribute('data-style')));
+        });
+
+        // Inicializar tutorial por defecto
+        selectTutorialStyle('baddie');
+
+        function showQuizResult(type) {
+            const resBox = document.getElementById('quiz-result');
+            document.getElementById('quiz-res-title').textContent = quizData[type].title;
+            document.getElementById('quiz-res-desc').textContent = quizData[type].desc;
+            document.getElementById('quiz-res-img').src = quizData[type].img;
+            resBox.classList.remove('hidden');
+        }
+
+        // Modal de Video
+        const videoModal = document.getElementById('video-modal');
+        const videoPlayer = document.getElementById('modal-video-player');
+        function openVideoModal(title, src, description) {
+            document.getElementById('video-modal-title').textContent = title;
+            document.getElementById('video-modal-desc').textContent = description;
+            videoPlayer.querySelector('source').src = src;
+            videoPlayer.load();
+            videoModal.classList.remove('hidden');
+            videoPlayer.play().catch(() => {});
+        }
+        function closeVideoModal() {
+            videoPlayer.pause();
+            videoModal.classList.add('hidden');
+        }
+
+        // Modal de Imagen
+        const imageModal = document.getElementById('image-modal');
+        function openImageModal(title, category, src, description) {
+            document.getElementById('img-modal-title').textContent = title;
+            document.getElementById('img-modal-cat').textContent = category;
+            document.getElementById('img-modal-src').src = src;
+            document.getElementById('img-modal-desc').textContent = description;
+            imageModal.classList.remove('hidden');
+        }
+        function closeImageModal() {
+            imageModal.classList.add('hidden');
+        }
+
+        // Modal Newsletter
+        const newsletterModal = document.getElementById('newsletter-modal');
+        function openNewsletterModal() {
+            mobileMenu.classList.add('hidden');
+            newsletterModal.classList.remove('hidden');
+        }
+        function closeNewsletterModal() {
+            newsletterModal.classList.add('hidden');
+        }
+        function handleSubscribe(e) {
+            e.preventDefault();
+            closeNewsletterModal();
+            showToast('¡Ya eres parte del Bestie Club! 💌✨');
+            e.target.reset();
+        }
+
+        // Notificación Toast
+        let toastTimeout;
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-message').textContent = message;
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 3000);
+        }
+
+        // Cerrar modales al hacer clic fuera
+        window.addEventListener('click', (e) => {
+            if (e.target === videoModal) closeVideoModal();
+            if (e.target === imageModal) closeImageModal();
+            if (e.target === newsletterModal) closeNewsletterModal();
+        });
+    </script>
+</body>
+</html>
